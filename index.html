@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetVida - Clínica Veterinária e PetShop</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+  <div class="logo">
+    <h1>🐾 PetVida</h1>
+  </div>
+
+  <nav>
+    <a href="#home">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#agendamento">Agendamento</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+</header>
+
+<section class="hero" id="home">
+
+  <div class="hero-text">
+    <h2>Cuidamos do seu melhor amigo!</h2>
+
+    <p>
+      Clínica veterinária completa com consultas,
+      vacinas, banho, tosa e petshop.
+    </p>
+
+    <button onclick="mostrarMensagem()">
+      Agendar Consulta
+    </button>
+  </div>
+
+</section>
+
+<section class="sobre" id="sobre">
+
+  <h2>Sobre Nós</h2>
+
+  <p>
+    A PetVida é uma clínica veterinária e petshop especializada
+    no cuidado completo de cães e gatos.
+    Trabalhamos com atendimento humanizado,
+    profissionais qualificados e produtos de alta qualidade.
+  </p>
+
+</section>
+
+<section class="servicos" id="servicos">
+
+  <h2>Nossos Serviços</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>🐶 Consultas</h3>
+      <p>Atendimento veterinário especializado.</p>
+    </div>
+
+    <div class="card">
+      <h3>💉 Vacinação</h3>
+      <p>Vacinas essenciais para a saúde do pet.</p>
+    </div>
+
+    <div class="card">
+      <h3>✂️ Banho e Tosa</h3>
+      <p>Higiene completa para cães e gatos.</p>
+    </div>
+
+    <div class="card">
+      <h3>🏥 Cirurgias</h3>
+      <p>Procedimentos cirúrgicos com segurança.</p>
+    </div>
+
+    <div class="card">
+      <h3>🚑 Emergência</h3>
+      <p>Atendimento rápido para emergências.</p>
+    </div>
+
+    <div class="card">
+      <h3>🛒 PetShop</h3>
+      <p>Produtos completos para seu animal.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="produtos" id="produtos">
+
+  <h2>Produtos em Destaque</h2>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1583511655826-05700d52f4d9?q=80&w=800" alt="Ração">
+
+      <h3>Rações</h3>
+
+      <p>Nutrição completa para seu pet.</p>
+
+      <button onclick="mostrarProdutos('racao')">
+        Ver Opções
+      </button>
+
+      <div class="lista-produtos" id="racao"></div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=800" alt="Brinquedos">
+
+      <h3>Brinquedos</h3>
+
+      <p>Diversão garantida para cães e gatos.</p>
+
+      <button onclick="mostrarProdutos('brinquedo')">
+        Ver Opções
+      </button>
+
+      <div class="lista-produtos" id="brinquedo"></div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=800" alt="Acessórios">
+
+      <h3>Acessórios</h3>
+
+      <p>Coleiras, roupas, camas e muito mais.</p>
+
+      <button onclick="mostrarProdutos('acessorio')">
+        Ver Opções
+      </button>
+
+      <div class="lista-produtos" id="acessorio"></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="agendamento" id="agendamento">
+
+  <h2>Agendamento</h2>
+
+  <form id="formulario">
+
+    <input type="text" placeholder="Nome do Tutor" required>
+
+    <input type="text" placeholder="Nome do Pet" required>
+
+    <input type="tel" placeholder="Telefone" required>
+
+    <select required>
+      <option value="">Selecione o Serviço</option>
+      <option>Consulta</option>
+      <option>Vacinação</option>
+      <option>Banho e Tosa</option>
+      <option>Cirurgia</option>
+    </select>
+
+    <button type="submit">
+      Enviar Agendamento
+    </button>
+
+  </form>
+
+</section>
+
+<section class="contato" id="contato">
+
+  <h2>Contato</h2>
+
+  <p>📍 Rua dos Animais, 123 - Brasilia-DF</p>
+
+  <p>📞 (11) 99999-9999</p>
+
+  <p>✉️ contato@petvida.com</p>
+
+</section>
+
+<footer>
+
+  <p>
+     PetVida - Clínica Veterinária e PetShop
+  </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
